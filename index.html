@@ -1,0 +1,976 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Mama Put brings authentic Nigerian food, catering, event dining, and home delivery to your table." />
+    <title>Mama Put | Authentic Naija Cuisine</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="Restore-rant.css" />
+</head>
+
+<body>
+    <header>
+        <div class="brand-wrap">
+            <img class="logo" src="restore-rant-logo.jpeg" alt="Mama Put logo" />
+            <div class="brand-copy">
+                <span class="brand-name">Mama Put</span>
+                <small>Authentic Naija Flavour</small>
+            </div>
+        </div>
+
+        <nav class="navbar" aria-label="Main navigation">
+            <ul>
+                <li>
+                    <a href="#home"><i class="fa-solid fa-house"></i> Home</a>
+                </li>
+                <li>
+                    <a href="#services"><i class="fa-solid fa-utensils"></i> Services</a>
+                </li>
+                <li class="menu-dropdown">
+                    <button type="button" class="menu-trigger" aria-expanded="false">
+                        <i class="fa-solid fa-bowl-food"></i> Menu
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <ul class="dropdown-menu" aria-label="Menu categories">
+                        <li><a href="#igbo">Igbo</a></li>
+                        <li><a href="#yoruba">Yoruba</a></li>
+                        <li><a href="#hausa-fulani">Hausa/Fulani</a></li>
+                        <li><a href="#calabar-urhobo">Calabar/Urhobo</a></li>
+                        <li><a href="#edo-efik">Edo/Efik</a></li>
+                        <li><a href="#port-harcourt-ijaw">Port Harcourt/Ijaw</a></li>
+                        <li><a href="#others">Others</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#contact-us"><i class="fa-solid fa-cart-shopping"></i> Contact</a>
+                </li>
+            </ul>
+            <div class="search-user">
+                <a href="#menu" aria-label="View menu"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href="cart.html" class="cart-link" aria-label="Shopping cart, 0 items"><i
+                        class="fa-solid fa-cart-shopping"></i><span class="cart-count" aria-hidden="true">0</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">Traditional • Fresh • Family-made</p>
+                <h1>
+                    Experience Naija,<br />
+                    <span>with your tongue.</span>
+                </h1>
+                <p class="hero-copy">
+                    From sizzling suya to comforting rice bowls and celebratory
+                    platters, we bring bold Nigerian flavors to your everyday meals and
+                    special occasions.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Let's begin</a>
+                    <a href="#services" class="btn btn-secondary">Explore Services</a>
+                </div>
+                <div class="mini-stats">
+                    <div>
+                        <strong>15+</strong>
+                        <span>Years serving</span>
+                    </div>
+                    <div>
+                        <strong>4.9/5</strong>
+                        <span>Guest rating</span>
+                    </div>
+                    <div>
+                        <strong>1k+</strong>
+                        <span>Meals delivered</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-panel" aria-label="Featured dish">
+                <div class="rating-badge">
+                    <i class="fa-solid fa-star"></i> 4.9 Local favorite
+                </div>
+                <div class="hero-card">
+                    <span class="mini-label">Today's favorite</span>
+                    <h3>Jollof Rice &amp; Chicken</h3>
+                    <p>
+                        Slow-cooked tomato rice with herbs, grilled chicken, plantain, and
+                        pepper sauce.
+                    </p>
+                    <div class="card-meta">
+                        <span class="price">₦ 4,200</span>
+                        <a href="#menu">Order now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="amenities">
+            <div class="section-heading">
+                <p class="eyebrow">What we do</p>
+                <h2>Dining experiences crafted for every moment</h2>
+            </div>
+
+            <div class="amenities-grid">
+                <div class="amenity-card">
+                    <i class="fa-solid fa-ring"></i>
+                    <h3>Weddings</h3>
+                    <p>Elegant catering for your dream day.</p>
+                </div>
+                <div class="amenity-card">
+                    <i class="fa-solid fa-plate-wheat"></i>
+                    <h3>Catering</h3>
+                    <p>Authentic menus for private and corporate events.</p>
+                </div>
+                <div class="amenity-card">
+                    <i class="fa-solid fa-champagne-glasses"></i>
+                    <h3>Banquets</h3>
+                    <p>Buffet-style celebrations with a Nigerian touch.</p>
+                </div>
+                <div class="amenity-card">
+                    <i class="fa-solid fa-apple-whole"></i>
+                    <h3>Diet Plans</h3>
+                    <p>Healthy, balanced meals without losing flavor.</p>
+                </div>
+                <div class="amenity-card">
+                    <i class="fa-solid fa-bicycle"></i>
+                    <h3>Home Delivery</h3>
+                    <p>Fresh meals brought right to your doorstep.</p>
+                </div>
+                <div class="amenity-card">
+                    <i class="fa-solid fa-kitchen-set"></i>
+                    <h3>Cooking Classes</h3>
+                    <p>Learn the art of Nigerian cooking hands-on.</p>
+                </div>
+                <div class="amenity-card">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <h3>Food Truck</h3>
+                    <p>Street-inspired favorites made for gatherings.</p>
+                </div>
+                <div class="amenity-card">
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                    <h3>Wholesale</h3>
+                    <p>Bulk meals and ingredients for parties and offices.</p>
+                </div>
+            </div>
+
+            <div class="amenities-footer">
+                <a href="#contact-us" class="btn btn-secondary">Plan your event</a>
+            </div>
+        </section>
+
+        <section id="menu" class="featured-menu">
+            <div class="section-heading">
+                <p class="eyebrow">Cuisine menu</p>
+                <h2>Explore our regional favorites</h2>
+            </div>
+
+            <div class="menu-category" id="igbo">
+                <div class="category-header">
+                    <h3>Igbo</h3>
+                </div>
+                <div class="food-grid">
+                    <article class="food-card">
+                        <img src="ofe-akwu.png" alt="Ofe Akwu" class="food-image" />
+                        <div class="food-card-body">
+                            <h3>Ofe Akwu</h3>
+                            <span class="food-description">A rich palm-nut fruit stew scented with aromatic scent
+                                leaves, traditionally served over boiled rice or yam.</span>
+                            <span class="food-price">₦4,200</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <img src="ofe-onugbu.jpg" alt="Ofe Onugbu" class="food-image" />
+                        <div class="food-card-body">
+                            <h3>Ofe Onugbu</h3>
+                            <span class="food-description">A savory bitter-leaf soup cooked with well-washed bitter
+                                leaves, cocoyam thickener, and assorted meats or dried
+                                fish.</span>
+                            <span class="food-price">₦4,500</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <img src="abacha-ugba.jpg" alt="Abacha and Ugba" class="food-image" />
+                        <div class="food-card-body">
+                            <h3>Abacha and Ugba</h3>
+                            <span class="food-description">A vibrant cassava flake salad mixed with oil bean slices,
+                                palm oil, potash, garden eggs, and spiced fish.</span>
+                            <span class="food-price">₦3,800</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <img src="nkwobi.jpg" alt="Nkwobi" class="food-image" />
+                        <div class="food-card-body">
+                            <h3>Nkwobi</h3>
+                            <span class="food-description">Tender, spiced cow foot cooked and served in a rich, warm
+                                palm oil and potash emulsion topped with sliced utazi
+                                leaves.</span>
+                            <span class="food-price">₦5,600</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <img src="isi-ewu.jpg" alt="Isi Ewu" class="food-image" />
+                        <div class="food-card-body">
+                            <h3>Isi Ewu</h3>
+                            <span class="food-description">A traditional Igbo delicacy of seasoned, spiced goat head
+                                served in a thick, savory potash-and-palm-oil sauce.</span>
+                            <span class="food-price">₦5,200</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <img src="ofe-owerri.jpg" alt="Ofe Owerri" class="food-image" />
+                        <div class="food-card-body">
+                            <h3>Ofe Owerri</h3>
+                            <span class="food-description">A luxury, multi-leaf soup packed with ugu and okazi leaves,
+                                loaded with generous cuts of meat and seafood.</span>
+                            <span class="food-price">₦4,800</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <img src="ofe-nsala.jpg" alt="Ofe Nsala" class="food-image" />
+                        <div class="food-card-body">
+                            <h3>Ofe Nsala</h3>
+                            <span class="food-description">A light, fiery "white soup" thickened with pounded yam and
+                                spiced with aromatic peppers, without any palm oil.</span>
+                            <span class="food-price">₦4,200</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <img src="ofe-egusi.jpg" alt="Ofe Egusi" class="food-image" />
+                        <div class="food-card-body">
+                            <h3>Ofe Egusi</h3>
+                            <span class="food-description">A rich, savory soup made from toasted ground melon seeds,
+                                palm oil, local spices, and leafy greens.</span>
+                            <span class="food-price">₦4,500</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="menu-category" id="legacy-yoruba">
+                <div class="category-header">
+                    <h3>Yoruba</h3>
+                </div>
+                <div class="food-grid">
+                    <article class="food-card">
+                        <div class="food-image food-yoruba-1"></div>
+                        <div class="food-card-body">
+                            <h3>Amala</h3>
+                            <span class="food-description">Swallow served with ewedu and soup</span>
+                            <span class="food-price">₦3,900</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-yoruba-2"></div>
+                        <div class="food-card-body">
+                            <h3>Ofada Rice</h3>
+                            <span class="food-description">Local rice served with Ayamase sauce</span>
+                            <span class="food-price">₦5,200</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-yoruba-3"></div>
+                        <div class="food-card-body">
+                            <h3>Asaro</h3>
+                            <span class="food-description">Yam pottage cooked with palm oil and pepper blend</span>
+                            <span class="food-price">₦4,100</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-yoruba-4"></div>
+                        <div class="food-card-body">
+                            <h3>Efo Riro</h3>
+                            <span class="food-description">Rich vegetable stew with pepper base and locust beans</span>
+                            <span class="food-price">₦4,300</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="menu-category" id="legacy-hausa-fulani">
+                <div class="category-header">
+                    <h3>Hausa / Fulani</h3>
+                </div>
+                <div class="food-grid">
+                    <article class="food-card">
+                        <div class="food-image food-hausa-1"></div>
+                        <div class="food-card-body">
+                            <h3>Tuwo Shinkafa</h3>
+                            <span class="food-description">Soft rice swallow</span>
+                            <span class="food-price">₦3,700</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-hausa-2"></div>
+                        <div class="food-card-body">
+                            <h3>Suya</h3>
+                            <span class="food-description">Thinly sliced spiced grilled meat</span>
+                            <span class="food-price">₦5,800</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-hausa-3"></div>
+                        <div class="food-card-body">
+                            <h3>Miyan Kuka</h3>
+                            <span class="food-description">Baobab leaf soup</span>
+                            <span class="food-price">₦4,200</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-hausa-4"></div>
+                        <div class="food-card-body">
+                            <h3>Fura da Nono</h3>
+                            <span class="food-description">Millet dough balls with fermented cow milk</span>
+                            <span class="food-price">₦2,800</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="menu-category" id="calabar">
+                <div class="category-header">
+                    <h3>Calabar</h3>
+                </div>
+                <div class="food-grid">
+                    <article class="food-card">
+                        <div class="food-image food-calabar-1"></div>
+                        <div class="food-card-body">
+                            <h3>Edikang Ikong</h3>
+                            <span class="food-description">Rich vegetable soup with fluted pumpkin and waterleaf</span>
+                            <span class="food-price">₦4,800</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-calabar-2"></div>
+                        <div class="food-card-body">
+                            <h3>Afang Soup</h3>
+                            <span class="food-description">Wild spinach and waterleaf soup</span>
+                            <span class="food-price">₦4,900</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-calabar-3"></div>
+                        <div class="food-card-body">
+                            <h3>Otong Soup</h3>
+                            <span class="food-description">Okra soup with local spices and seafood</span>
+                            <span class="food-price">₦5,100</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="menu-category" id="urhobo">
+                <div class="category-header">
+                    <h3>Urhobo</h3>
+                </div>
+                <div class="food-grid">
+                    <article class="food-card">
+                        <div class="food-image food-urhobo-1"></div>
+                        <div class="food-card-body">
+                            <h3>Oghwo Soup</h3>
+                            <span class="food-description">Palm oil and garri-thickened soup</span>
+                            <span class="food-price">₦4,600</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-urhobo-2"></div>
+                        <div class="food-card-body">
+                            <h3>Banga Soup</h3>
+                            <span class="food-description">Rich palm fruit soup with local spices</span>
+                            <span class="food-price">₦4,700</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-urhobo-3"></div>
+                        <div class="food-card-body">
+                            <h3>Ukodo</h3>
+                            <span class="food-description">Yam and unripe plantain pepper soup pottage</span>
+                            <span class="food-price">₦4,400</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="menu-category" id="ijaw">
+                <div class="category-header">
+                    <h3>Ijaw</h3>
+                </div>
+                <div class="food-grid">
+                    <article class="food-card">
+                        <div class="food-image food-ijaw-1"></div>
+                        <div class="food-card-body">
+                            <h3>Fisherman Soup</h3>
+                            <span class="food-description">Seafood-rich soup with catfish, crab and prawns</span>
+                            <span class="food-price">₦6,200</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-ijaw-2"></div>
+                        <div class="food-card-body">
+                            <h3>Kekefiyai</h3>
+                            <span class="food-description">Unripe plantain pottage with palm oil and mixed
+                                seafood</span>
+                            <span class="food-price">₦5,600</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-ijaw-3"></div>
+                        <div class="food-card-body">
+                            <h3>Bole and Fish</h3>
+                            <span class="food-description">Roasted plantain with grilled fish and spicy palm oil
+                                sauce</span>
+                            <span class="food-price">₦5,400</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="menu-category" id="edo">
+                <div class="category-header">
+                    <h3>Edo</h3>
+                </div>
+                <div class="food-grid">
+                    <article class="food-card">
+                        <div class="food-image food-edo-1"></div>
+                        <div class="food-card-body">
+                            <h3>Black Soup</h3>
+                            <span class="food-description">Leaf soup made with blended scent leaves and uziza</span>
+                            <span class="food-price">₦4,900</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-edo-2"></div>
+                        <div class="food-card-body">
+                            <h3>Bini Yam Pottage</h3>
+                            <span class="food-description">Comforting yam pottage with hearty seasoning</span>
+                            <span class="food-price">₦4,300</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-edo-3"></div>
+                        <div class="food-card-body">
+                            <h3>Pounded Yam</h3>
+                            <span class="food-description">Served with egusi and bushmeat</span>
+                            <span class="food-price">₦6,100</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="menu-category" id="efik">
+                <div class="category-header">
+                    <h3>Efik</h3>
+                </div>
+                <div class="food-grid">
+                    <article class="food-card">
+                        <div class="food-image food-efik-1"></div>
+                        <div class="food-card-body">
+                            <h3>Editan Soup</h3>
+                            <span class="food-description">Soup made from Editan leaves and waterleaf</span>
+                            <span class="food-price">₦4,800</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-efik-2"></div>
+                        <div class="food-card-body">
+                            <h3>Afia Efere</h3>
+                            <span class="food-description">White soup with goat meat or chicken</span>
+                            <span class="food-price">₦5,300</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-efik-3"></div>
+                        <div class="food-card-body">
+                            <h3>Iwuk Edesi</h3>
+                            <span class="food-description">Efik palm oil rice with crayfish and smoked fish</span>
+                            <span class="food-price">₦4,500</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="menu-category" id="legacy-others">
+                <div class="category-header">
+                    <h3>Others</h3>
+                </div>
+                <div class="food-grid">
+                    <article class="food-card">
+                        <div class="food-image food-other-1"></div>
+                        <div class="food-card-body">
+                            <h3>Jollof Rice</h3>
+                            <span class="food-description">Classic party rice with rich tomato base</span>
+                            <span class="food-price">₦4,200</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-other-2"></div>
+                        <div class="food-card-body">
+                            <h3>Adalu</h3>
+                            <span class="food-description">Corn and bean pottage</span>
+                            <span class="food-price">₦3,900</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-other-3"></div>
+                        <div class="food-card-body">
+                            <h3>Dodo</h3>
+                            <span class="food-description">Fried ripe plantain slices</span>
+                            <span class="food-price">₦2,600</span>
+                        </div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image food-other-4"></div>
+                        <div class="food-card-body">
+                            <h3>Kunun Zaki</h3>
+                            <span class="food-description">Refreshing cereal drink</span>
+                            <span class="food-price">₦1,800</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <div class="requested-menu">
+                <div class="menu-category" id="yoruba">
+                    <div class="category-header">
+                        <h3>Yoruba</h3>
+                    </div>
+                    <div class="food-grid">
+                        <article class="food-card">
+                            <img src="amala-ewedu.jpg" alt="Amala and ewedu" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Amala &amp; Ewedu</h3>
+                                <span class="food-description">A dark yam-flour swallow served with silky jute-leaf soup
+                                    and spicy pepper stew.</span><span class="food-price">₦3,900</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="ofada-rice-sauce.jpg" alt="Ofada rice and sauce" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Ofada Rice &amp; Sauce</h3>
+                                <span class="food-description">Unpolished local rice paired with a fiery green pepper
+                                    and
+                                    bleached palm oil stew.</span><span class="food-price">₦5,200</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="asaro.jpg" alt="Asaro yam pottage" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Asaro</h3>
+                                <span class="food-description">Soft yam chunks mashed into a rich, palm-oil-infused
+                                    chili
+                                    porridge.</span><span class="food-price">₦4,100</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="efo-riro.jpg" alt="Efo riro" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Efo Riro</h3>
+                                <span class="food-description">A rich, savory spinach stew loaded with locust beans,
+                                    palm
+                                    oil, and meats.</span><span class="food-price">₦4,300</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="ewa-agoyin.jpg" alt="Ewa agoyin" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Ewa Agoyin</h3>
+                                <span class="food-description">Mash-soft boiled beans topped with a dark, caramelized
+                                    chili oil sauce.</span><span class="food-price">₦3,500</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="akara-ogi.jpg" alt="Akara and ogi" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Akara &amp; Ogi</h3>
+                                <span class="food-description">Crispy deep-fried bean fritters paired with warm,
+                                    fermented
+                                    corn porridge.</span><span class="food-price">₦2,500</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="menu-category" id="hausa-fulani">
+                    <div class="category-header">
+                        <h3>Hausa/Fulani</h3>
+                    </div>
+                    <div class="food-grid">
+                        <article class="food-card">
+                            <img src="tuwo-shinkafa.jpg" alt="Tuwo shinkafa" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Tuwo Shinkafa</h3>
+                                <span class="food-description">A soft, smooth swallow made from overcooked short-grain
+                                    rice.</span><span class="food-price">₦3,500</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="miyan-kuka.jpg" alt="Miyan kuka" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Miyan Kuka</h3>
+                                <span class="food-description">A savory green soup made from powdered baobab leaves and
+                                    northern spices.</span><span class="food-price">₦4,500</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="fura-da-nono.jpg" alt="Fura da nono" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Fura da Nono</h3>
+                                <span class="food-description">A refreshing drink of spiced millet balls mashed into
+                                    fresh
+                                    cow's milk yogurt.</span><span class="food-price">₦2,500</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="dambu-nama.jpg" alt="Dambu nama" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Dambu Nama</h3>
+                                <span class="food-description">Shredded, spice-rubbed beef dried and fried into a savory
+                                    meat floss.</span><span class="food-price">₦4,800</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="menu-category" id="calabar-urhobo">
+                    <div class="category-header">
+                        <h3>Calabar/Urhobo</h3>
+                    </div>
+                    <div class="food-grid">
+                        <article class="food-card">
+                            <img src="edikang-ikong.jpg" alt="Edikang ikong" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Edikang Ikong</h3>
+                                <span class="food-description">A premium, leafy green soup loaded with waterleaf, ugu,
+                                    and
+                                    assorted seafood.</span><span class="food-price">₦6,000</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="otong-soup.jpg" alt="Otong soup" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Otong Soup</h3>
+                                <span class="food-description">A leafy Urhobo okra soup prized for its slick, draw
+                                    texture
+                                    and rich meat base.</span><span class="food-price">₦4,800</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="ughwo-soup.jpg" alt="Owo soup" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Owo Soup</h3>
+                                <span class="food-description">A thick, golden Urhobo soup made from palm oil and potash
+                                    water, served with boiled yam.</span><span class="food-price">₦4,500</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="banga-starch.jpg" alt="Banga soup and starch" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Banga Soup &amp; Starch</h3>
+                                <span class="food-description">A rich palm-fruit broth served alongside smooth, yellow
+                                    cassava starch swallow.</span><span class="food-price">₦5,500</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="ukodo.jpg" alt="Ukodo" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Ukodo</h3>
+                                <span class="food-description">A spicy pepper soup porridge of yam, unripe plantain, and
+                                    fresh meat.</span><span class="food-price">₦5,000</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="menu-category" id="edo-efik">
+                    <div class="category-header">
+                        <h3>Edo/Efik</h3>
+                    </div>
+                    <div class="food-grid">
+                        <article class="food-card">
+                            <img src="black-soup.jpg" alt="Black soup" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Black Soup</h3>
+                                <span class="food-description">An Edo herbal soup made from ground bitter leaf and scent
+                                    leaves, giving it a dark hue.</span><span class="food-price">₦4,800</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="bini-yam-pottage.jpg" alt="Bini yam pottage" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Bini Yam Pottage</h3>
+                                <span class="food-description">Mashed yam cooked with palm oil, peppers, and dried
+                                    fish.</span><span class="food-price">₦4,200</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="editan-soup.jpg" alt="Editan soup" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Editan Soup</h3>
+                                <span class="food-description">An Efik vegetable soup featuring finely sliced editan
+                                    leaves for a subtle bitter finish.</span><span class="food-price">₦4,800</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="afia-efere.jpg" alt="Afia efere" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Afia Efere</h3>
+                                <span class="food-description">A light, spicy Efik "white soup" made with meat and
+                                    spices
+                                    without palm oil.</span><span class="food-price">₦5,300</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="iwuk-edesi.jpg" alt="Iwuk edesi" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Iwuk Edesi</h3>
+                                <span class="food-description">A fragrant Efik palm-oil fried rice cooked with smoked
+                                    fish
+                                    and scent leaves.</span><span class="food-price">₦4,500</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="menu-category" id="port-harcourt-ijaw">
+                    <div class="category-header">
+                        <h3>Port Harcourt/Ijaw</h3>
+                    </div>
+                    <div class="food-grid">
+                        <article class="food-card">
+                            <img src="fisherman-soup.jpg" alt="Fisherman soup" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Fisherman Soup</h3>
+                                <span class="food-description">A fiery coastal soup packed with fresh fish, crabs, and
+                                    prawns in palm oil broth.</span><span class="food-price">₦6,500</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="keke-fiyai.jpg" alt="Keke fiyai" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Keke Fiyai</h3>
+                                <span class="food-description">Unripe plantains stewed into a savory seafood porridge
+                                    with
+                                    local spices.</span><span class="food-price">₦4,800</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="bole-fish.jpg" alt="Bole and fish" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Bole &amp; Fish</h3>
+                                <span class="food-description">Charcoal-roasted plantains served with smoky grilled fish
+                                    and fiery palm oil sauce.</span><span class="food-price">₦5,500</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="native-soup.jpg" alt="Native soup" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Native Soup</h3>
+                                <span class="food-description">A thick Rivers State coastal soup loaded with mixed fresh
+                                    seafood.</span><span class="food-price">₦6,000</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="menu-category" id="others">
+                    <div class="category-header">
+                        <h3>Others</h3>
+                    </div>
+                    <div class="food-grid">
+                        <article class="food-card">
+                            <img src="jollof-rice.jpg" alt="Jollof rice" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Jollof Rice</h3>
+                                <span class="food-description">Iconic long-grain rice simmered in a smoky, rich pepper
+                                    and
+                                    tomato broth.</span><span class="food-price">₦4,200</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="small-chops.jpg" alt="Small chops" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Small Chops</h3>
+                                <span class="food-description">A finger-food platter featuring puff-puff, samosas, and
+                                    peppered meats.</span><span class="food-price">₦3,500</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="adalu-(corn-beans).jpg" alt="Adalu, corn and beans" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Adalu (Corn &amp; Beans)</h3>
+                                <span class="food-description">A classic savory one-pot blend of stewed corn and
+                                    beans.</span><span class="food-price">₦3,900</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="suya-kilishi.jpg" alt="Suya and kilishi" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Suya &amp; Kilishi</h3>
+                                <span class="food-description">Suya is spicy skewered grilled meat, while kilishi is its
+                                    thin, sun-dried jerky equivalent.</span><span class="food-price">₦5,800</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="yam-egg-source.jpg" alt="Yam and egg sauce" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Yam &amp; Egg Sauce</h3>
+                                <span class="food-description">Boiled or fried yam served with a stir-fried tomato and
+                                    egg
+                                    sauce.</span><span class="food-price">₦3,500</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="fried-rice-salad.jpg" alt="Fried rice and salad" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Fried Rice &amp; Salad</h3>
+                                <span class="food-description">Herb-seasoned rice fried with mixed veggies, served
+                                    alongside coleslaw.</span><span class="food-price">₦4,500</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="native-spaghetti.jpg" alt="Native spaghetti" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Native Spaghetti</h3>
+                                <span class="food-description">Pasta cooked Nigerian-style with palm oil, locust beans,
+                                    and dried fish.</span><span class="food-price">₦4,000</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="native-rice.jpg" alt="Native rice" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Native Rice</h3>
+                                <span class="food-description">A rustic one-pot rice stewed with palm oil, locust beans,
+                                    and dried fish.</span><span class="food-price">₦4,200</span>
+                            </div>
+                        </article>
+                        <article class="food-card">
+                            <img src="kunu-zobo.jpg" alt="Kunu and zobo" class="food-image" />
+                            <div class="food-card-body">
+                                <h3>Kunu and Zobo</h3>
+                                <span class="food-description">Kunu is a spiced grain drink; Zobo is a chilled hibiscus
+                                    tea.</span><span class="food-price">₦1,800</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact-us" class="contact-section">
+            <h2>Contact us</h2>
+
+            <!-- Contact Info Cards -->
+            <div class="contact-info-grid">
+                <div class="contact-info-card">
+                    <i class="fa-solid fa-phone"></i>
+                    <p>808-733-8996</p>
+                    <p>702-609-8070</p>
+                </div>
+                <div class="contact-info-card">
+                    <i class="fa-solid fa-envelope"></i>
+                    <p>kingjohnphilip@gmail.com</p>
+                </div>
+                <div class="contact-info-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p>
+                        1398 ogbafia go carry u loss,<br />mami water go bring you back
+                    </p>
+                </div>
+            </div>
+
+            <p class="contact-prompt">
+                If you got any questions please send us a message
+            </p>
+
+            <!-- Contact Form -->
+            <form class="contact-form" action="#" method="POST">
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required />
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required />
+                    </div>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" name="message" rows="6" placeholder="Message" required></textarea>
+                </div>
+                <div class="form-action">
+                    <button type="submit" class="btn btn-primary">Send Feedback</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <!-- Brand Info -->
+            <div class="footer-col footer-brand">
+                <div class="footer-logo">
+                    <img src="restore-rant-logo.jpeg" alt="JIM Logo" />
+                    <span>Mama Put</span>
+                </div>
+                <p>
+                    From jollof rice and suya to beloved regional soups, we bring the
+                    bold, comforting flavors of Nigerian home cooking to every table.
+                </p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/18tx4LAwFo/" aria-label="Facebook"><i
+                            class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/_kj_on_insta?dlrf=MTh1b2F2cHNwYTZvcA==" aria-label="Instagram"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="https://x.com/KingjohnASIM" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://wa.me/2348087338996" aria-label="WhatsApp"><i
+                            class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#contact-us">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Weddings</a></li>
+                    <li><a href="#services">Catering</a></li>
+                    <li><a href="#services">Banquets</a></li>
+                    <li><a href="#services">Diet Plans</a></li>
+                    <li><a href="#services">Home Delivery</a></li>
+                    <li><a href="#services">Cooking Classes</a></li>
+                    <li><a href="#services">Food Truck</a></li>
+                    <li><a href="#services">Wholesale</a></li>
+                </ul>
+            </div>
+
+            <!-- Opening Hours -->
+            <div class="footer-col">
+                <h4>Working Hours</h4>
+                <ul class="hours-list">
+                    <li><span>Mon - Fri:</span> 6:00 AM - 10:00 PM</li>
+                    <li><span>Saturday:</span> 7:00 AM - 8:00 PM</li>
+                    <li><span>Sunday:</span> 8:00 AM - 6:00 PM</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mama put. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="Restore-rant.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review your Mama Put food order.">
+    <title>Your Cart | Mama Put</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="Restore-rant.css">
+</head>
+<body class="food-detail-body cart-page">
+    <header class="food-detail-header">
+        <a href="Restore-rant.html#menu" class="detail-back-link"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to menu</a>
+        <a href="Restore-rant.html#home" class="food-detail-brand">
+            <img src="restore-rant-logo.jpeg" alt="">
+            <span>Mama Put</span>
+        </a>
+        <a href="cart.html" class="cart-link" aria-label="Shopping cart, 0 items">
+            <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+            <span class="cart-count" aria-hidden="true">0</span>
+        </a>
+    </header>
+
+    <main class="food-detail-main cart-main">
+        <div class="cart-page-heading">
+            <p>Your order</p>
+            <h1>Your Cart</h1>
+        </div>
+        <div class="cart-layout">
+            <section aria-label="Cart items">
+                <div id="cart-items" class="cart-items"></div>
+                <div id="cart-empty-state" class="cart-empty-state" hidden>
+                    <p>Your cart is empty.</p>
+                    <a href="index.html#menu">Browse the menu</a>
+                </div>
+            </section>
+            <aside class="cart-summary" aria-label="Order summary">
+                <h2>Order summary</h2>
+                <div class="cart-total-row">
+                    <span>Total</span>
+                    <strong id="cart-total">₦0</strong>
+                </div>
+                <button type="button" id="cart-checkout" class="cart-checkout-button">Checkout</button>
+            </aside>
+        </div>
+    </main>
+
+    <script src="Restore-rant.js"></script>
+</body>
+</html>
